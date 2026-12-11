@@ -1,70 +1,80 @@
 {
   "treemap": {
     "examplePath": "www/src/views/IndexView/IndexLineChart.tsx",
-    "totalSize": 1015443,
-    "totalSizeLabel": "991.64 KB",
-    "moduleCount": 386,
-    "generatedAt": "2026-11-21T17:10:33.013Z",
+    "totalSize": 993154,
+    "totalSizeLabel": "969.88 KB",
+    "moduleCount": 372,
+    "generatedAt": "2026-12-11T13:50:47.425Z",
     "stages": [
       {
         "stage": "es6-folder",
-        "bytes": 1667166,
-        "humanReadableSize": "1.59 MB",
+        "bytes": 1874748,
+        "humanReadableSize": "1.79 MB",
         "reductionFromBaselinePercent": 0
       },
       {
         "stage": "tree-shaken",
-        "bytes": 1018368,
-        "humanReadableSize": "994.50 KB",
+        "bytes": 996111,
+        "humanReadableSize": "972.76 KB",
         "reductionFromBaselinePercent": 0
       },
       {
         "stage": "minified",
-        "bytes": 327120,
-        "humanReadableSize": "319.45 KB",
-        "reductionFromBaselinePercent": 67.88
+        "bytes": 317243,
+        "humanReadableSize": "309.81 KB",
+        "reductionFromBaselinePercent": 68.15
       },
       {
         "stage": "minified+gzip",
-        "bytes": 107237,
-        "humanReadableSize": "104.72 KB",
-        "reductionFromBaselinePercent": 89.47
+        "bytes": 104372,
+        "humanReadableSize": "101.93 KB",
+        "reductionFromBaselinePercent": 89.52
       }
     ],
     "tree": {
       "name": "bundle",
       "fullPath": "bundle",
-      "value": 1015443,
+      "value": 993154,
       "children": [
         {
           "name": "src",
           "fullPath": "src",
-          "value": 610245,
+          "value": 645507,
           "children": [
             {
               "name": "state",
               "fullPath": "src/state",
-              "value": 193873,
+              "value": 205784,
               "children": [
                 {
                   "name": "selectors",
                   "fullPath": "src/state/selectors",
-                  "value": 121707,
+                  "value": 127808,
                   "children": [
                     {
                       "name": "axisSelectors.ts",
                       "fullPath": "src/state/selectors/axisSelectors.ts",
-                      "value": 58594
+                      "value": 59069
                     },
                     {
                       "name": "combiners",
                       "fullPath": "src/state/selectors/combiners",
-                      "value": 21153,
+                      "value": 25312,
                       "children": [
                         {
                           "name": "combineTooltipPayload.ts",
                           "fullPath": "src/state/selectors/combiners/combineTooltipPayload.ts",
-                          "value": 7025
+                          "value": 7292
+                        },
+                        {
+                          "name": "combinePlaceTooltipIndex.ts",
+                          "fullPath": "src/state/selectors/combiners/combinePlaceTooltipIndex.ts",
+                          "value": 3044
+                        },
+                        {
+                          "name": "combineTooltipInteractionState.ts",
+                          "fullPath": "src/state/selectors/combiners/combineTooltipInteractionState.ts",
+                          "value": 2655
                         },
                         {
                           "name": "combineActiveTooltipIndex.ts",
@@ -84,12 +94,7 @@
                         {
                           "name": "combineDisplayedStackedData.ts",
                           "fullPath": "src/state/selectors/combiners/combineDisplayedStackedData.ts",
-                          "value": 1822
-                        },
-                        {
-                          "name": "combineTooltipInteractionState.ts",
-                          "fullPath": "src/state/selectors/combiners/combineTooltipInteractionState.ts",
-                          "value": 1708
+                          "value": 1723
                         },
                         {
                           "name": "combineConfiguredScale.ts",
@@ -126,7 +131,7 @@
                     {
                       "name": "tooltipSelectors.ts",
                       "fullPath": "src/state/selectors/tooltipSelectors.ts",
-                      "value": 14194
+                      "value": 14310
                     },
                     {
                       "name": "polarAxisSelectors.ts",
@@ -136,7 +141,7 @@
                     {
                       "name": "selectors.ts",
                       "fullPath": "src/state/selectors/selectors.ts",
-                      "value": 3918
+                      "value": 3943
                     },
                     {
                       "name": "effectiveDataKeySelectors.ts",
@@ -146,7 +151,7 @@
                     {
                       "name": "selectChartOffsetInternal.ts",
                       "fullPath": "src/state/selectors/selectChartOffsetInternal.ts",
-                      "value": 3000
+                      "value": 3015
                     },
                     {
                       "name": "dataSelectors.ts",
@@ -157,6 +162,11 @@
                       "name": "lineSelectors.ts",
                       "fullPath": "src/state/selectors/lineSelectors.ts",
                       "value": 2681
+                    },
+                    {
+                      "name": "zoomSelectors.ts",
+                      "fullPath": "src/state/selectors/zoomSelectors.ts",
+                      "value": 1621
                     },
                     {
                       "name": "touchSelectors.ts",
@@ -174,11 +184,6 @@
                       "value": 733
                     },
                     {
-                      "name": "brushSelectors.ts",
-                      "fullPath": "src/state/selectors/brushSelectors.ts",
-                      "value": 497
-                    },
-                    {
                       "name": "selectTooltipAxisType.ts",
                       "fullPath": "src/state/selectors/selectTooltipAxisType.ts",
                       "value": 462
@@ -187,6 +192,11 @@
                       "name": "rootPropsSelectors.ts",
                       "fullPath": "src/state/selectors/rootPropsSelectors.ts",
                       "value": 451
+                    },
+                    {
+                      "name": "brushSelectors.ts",
+                      "fullPath": "src/state/selectors/brushSelectors.ts",
+                      "value": 447
                     },
                     {
                       "name": "selectPlotArea.ts",
@@ -207,11 +217,6 @@
                       "name": "selectActivePropsFromChartPointer.ts",
                       "fullPath": "src/state/selectors/selectActivePropsFromChartPointer.ts",
                       "value": 337
-                    },
-                    {
-                      "name": "zoomSelectors.ts",
-                      "fullPath": "src/state/selectors/zoomSelectors.ts",
-                      "value": 260
                     },
                     {
                       "name": "selectAllAxes.ts",
@@ -271,19 +276,24 @@
                   ]
                 },
                 {
-                  "name": "tooltipSlice.ts",
-                  "fullPath": "src/state/tooltipSlice.ts",
-                  "value": 7703
-                },
-                {
                   "name": "keyboardEventsMiddleware.ts",
                   "fullPath": "src/state/keyboardEventsMiddleware.ts",
-                  "value": 6631
+                  "value": 9094
+                },
+                {
+                  "name": "tooltipSlice.ts",
+                  "fullPath": "src/state/tooltipSlice.ts",
+                  "value": 7731
                 },
                 {
                   "name": "cartesianAxisSlice.ts",
                   "fullPath": "src/state/cartesianAxisSlice.ts",
-                  "value": 6468
+                  "value": 6553
+                },
+                {
+                  "name": "touchEventsMiddleware.ts",
+                  "fullPath": "src/state/touchEventsMiddleware.ts",
+                  "value": 5696
                 },
                 {
                   "name": "mouseEventsMiddleware.ts",
@@ -296,19 +306,14 @@
                   "value": 5218
                 },
                 {
-                  "name": "touchEventsMiddleware.ts",
-                  "fullPath": "src/state/touchEventsMiddleware.ts",
-                  "value": 4468
+                  "name": "zIndexSlice.ts",
+                  "fullPath": "src/state/zIndexSlice.ts",
+                  "value": 3301
                 },
                 {
                   "name": "store.ts",
                   "fullPath": "src/state/store.ts",
-                  "value": 3366
-                },
-                {
-                  "name": "zIndexSlice.ts",
-                  "fullPath": "src/state/zIndexSlice.ts",
-                  "value": 3301
+                  "value": 3289
                 },
                 {
                   "name": "chartDataSlice.ts",
@@ -316,14 +321,14 @@
                   "value": 3195
                 },
                 {
+                  "name": "zoomSlice.ts",
+                  "fullPath": "src/state/zoomSlice.ts",
+                  "value": 2270
+                },
+                {
                   "name": "graphicalItemsSlice.ts",
                   "fullPath": "src/state/graphicalItemsSlice.ts",
                   "value": 2231
-                },
-                {
-                  "name": "zoomSlice.ts",
-                  "fullPath": "src/state/zoomSlice.ts",
-                  "value": 2148
                 },
                 {
                   "name": "legendSlice.ts",
@@ -333,7 +338,12 @@
                 {
                   "name": "hooks.ts",
                   "fullPath": "src/state/hooks.ts",
-                  "value": 1624
+                  "value": 2075
+                },
+                {
+                  "name": "keyboardTooltipVisibility.ts",
+                  "fullPath": "src/state/keyboardTooltipVisibility.ts",
+                  "value": 1648
                 },
                 {
                   "name": "RechartsStoreProvider.tsx",
@@ -381,14 +391,14 @@
                   "value": 980
                 },
                 {
-                  "name": "zoomSettingsSlice.ts",
-                  "fullPath": "src/state/zoomSettingsSlice.ts",
-                  "value": 952
-                },
-                {
                   "name": "layoutSlice.ts",
                   "fullPath": "src/state/layoutSlice.ts",
                   "value": 949
+                },
+                {
+                  "name": "brushSlice.ts",
+                  "fullPath": "src/state/brushSlice.ts",
+                  "value": 878
                 },
                 {
                   "name": "SetLegendPayload.ts",
@@ -423,14 +433,19 @@
                   "value": 633
                 },
                 {
-                  "name": "brushSlice.ts",
-                  "fullPath": "src/state/brushSlice.ts",
-                  "value": 631
-                },
-                {
                   "name": "polarOptionsSlice.ts",
                   "fullPath": "src/state/polarOptionsSlice.ts",
-                  "value": 610
+                  "value": 592
+                },
+                {
+                  "name": "ReportEventSettings.tsx",
+                  "fullPath": "src/state/ReportEventSettings.tsx",
+                  "value": 457
+                },
+                {
+                  "name": "ReportChartProps.tsx",
+                  "fullPath": "src/state/ReportChartProps.tsx",
+                  "value": 419
                 },
                 {
                   "name": "reduxDevtoolsJsonStringifyReplacer.ts",
@@ -438,41 +453,36 @@
                   "value": 353
                 },
                 {
-                  "name": "ReportEventSettings.tsx",
-                  "fullPath": "src/state/ReportEventSettings.tsx",
-                  "value": 268
-                },
-                {
-                  "name": "ReportChartProps.tsx",
-                  "fullPath": "src/state/ReportChartProps.tsx",
-                  "value": 169
+                  "name": "castDraft.ts",
+                  "fullPath": "src/state/castDraft.ts",
+                  "value": 146
                 }
               ]
             },
             {
               "name": "util",
               "fullPath": "src/util",
-              "value": 120638,
+              "value": 125739,
               "children": [
                 {
                   "name": "scale",
                   "fullPath": "src/util/scale",
-                  "value": 16234,
+                  "value": 17253,
                   "children": [
                     {
                       "name": "getNiceTickValues.ts",
                       "fullPath": "src/util/scale/getNiceTickValues.ts",
-                      "value": 10767
+                      "value": 10841
                     },
                     {
                       "name": "createCategoricalInverse.ts",
                       "fullPath": "src/util/scale/createCategoricalInverse.ts",
-                      "value": 1964
+                      "value": 2895
                     },
                     {
                       "name": "RechartsScale.ts",
                       "fullPath": "src/util/scale/RechartsScale.ts",
-                      "value": 1806
+                      "value": 1820
                     },
                     {
                       "name": "util",
@@ -491,24 +501,12 @@
                 {
                   "name": "ChartUtils.ts",
                   "fullPath": "src/util/ChartUtils.ts",
-                  "value": 14440
+                  "value": 14438
                 },
                 {
-                  "name": "zoom",
-                  "fullPath": "src/util/zoom",
-                  "value": 8478,
-                  "children": [
-                    {
-                      "name": "viewport.ts",
-                      "fullPath": "src/util/zoom/viewport.ts",
-                      "value": 5109
-                    },
-                    {
-                      "name": "transform.ts",
-                      "fullPath": "src/util/zoom/transform.ts",
-                      "value": 3369
-                    }
-                  ]
+                  "name": "useElementSize.ts",
+                  "fullPath": "src/util/useElementSize.ts",
+                  "value": 6737
                 },
                 {
                   "name": "svgPropertiesNoEvents.ts",
@@ -521,24 +519,46 @@
                   "value": 6694
                 },
                 {
+                  "name": "zoom",
+                  "fullPath": "src/util/zoom",
+                  "value": 6146,
+                  "children": [
+                    {
+                      "name": "viewport.ts",
+                      "fullPath": "src/util/zoom/viewport.ts",
+                      "value": 3950
+                    },
+                    {
+                      "name": "projection.ts",
+                      "fullPath": "src/util/zoom/projection.ts",
+                      "value": 1387
+                    },
+                    {
+                      "name": "zoomSupport.ts",
+                      "fullPath": "src/util/zoom/zoomSupport.ts",
+                      "value": 809
+                    }
+                  ]
+                },
+                {
                   "name": "getActiveCoordinate.ts",
                   "fullPath": "src/util/getActiveCoordinate.ts",
                   "value": 5637
                 },
                 {
-                  "name": "propsAreEqual.ts",
-                  "fullPath": "src/util/propsAreEqual.ts",
-                  "value": 5237
+                  "name": "ReduceCSSCalc.ts",
+                  "fullPath": "src/util/ReduceCSSCalc.ts",
+                  "value": 5607
                 },
                 {
                   "name": "DataUtils.ts",
                   "fullPath": "src/util/DataUtils.ts",
-                  "value": 5220
+                  "value": 5401
                 },
                 {
-                  "name": "ReduceCSSCalc.ts",
-                  "fullPath": "src/util/ReduceCSSCalc.ts",
-                  "value": 5145
+                  "name": "propsAreEqual.ts",
+                  "fullPath": "src/util/propsAreEqual.ts",
+                  "value": 5237
                 },
                 {
                   "name": "resolveDefaultProps.tsx",
@@ -553,12 +573,7 @@
                 {
                   "name": "types.ts",
                   "fullPath": "src/util/types.ts",
-                  "value": 4033
-                },
-                {
-                  "name": "useElementOffset.ts",
-                  "fullPath": "src/util/useElementOffset.ts",
-                  "value": 3378
+                  "value": 4232
                 },
                 {
                   "name": "excludeEventProps.ts",
@@ -579,6 +594,11 @@
                   "name": "DOMUtils.ts",
                   "fullPath": "src/util/DOMUtils.ts",
                   "value": 2400
+                },
+                {
+                  "name": "clsx.ts",
+                  "fullPath": "src/util/clsx.ts",
+                  "value": 2117
                 },
                 {
                   "name": "svgPropertiesAndEvents.ts",
@@ -663,12 +683,12 @@
                 {
                   "name": "payload",
                   "fullPath": "src/util/payload",
-                  "value": 481,
+                  "value": 528,
                   "children": [
                     {
                       "name": "getUniqPayload.ts",
                       "fullPath": "src/util/payload/getUniqPayload.ts",
-                      "value": 481
+                      "value": 528
                     }
                   ]
                 },
@@ -710,6 +730,11 @@
                   "value": 278
                 },
                 {
+                  "name": "Events.ts",
+                  "fullPath": "src/util/Events.ts",
+                  "value": 200
+                },
+                {
                   "name": "getClassNameFromUnknown.tsx",
                   "fullPath": "src/util/getClassNameFromUnknown.tsx",
                   "value": 171
@@ -718,11 +743,6 @@
                   "name": "isWellBehavedNumber.ts",
                   "fullPath": "src/util/isWellBehavedNumber.ts",
                   "value": 160
-                },
-                {
-                  "name": "Events.ts",
-                  "fullPath": "src/util/Events.ts",
-                  "value": 149
                 },
                 {
                   "name": "getSliced.ts",
@@ -739,12 +759,12 @@
             {
               "name": "cartesian",
               "fullPath": "src/cartesian",
-              "value": 92910,
+              "value": 98472,
               "children": [
                 {
                   "name": "Line.tsx",
                   "fullPath": "src/cartesian/Line.tsx",
-                  "value": 18192
+                  "value": 20573
                 },
                 {
                   "name": "CartesianGrid.tsx",
@@ -754,27 +774,27 @@
                 {
                   "name": "CartesianAxis.tsx",
                   "fullPath": "src/cartesian/CartesianAxis.tsx",
-                  "value": 15343
-                },
-                {
-                  "name": "getCartesianPosition.tsx",
-                  "fullPath": "src/cartesian/getCartesianPosition.tsx",
-                  "value": 7207
-                },
-                {
-                  "name": "YAxis.tsx",
-                  "fullPath": "src/cartesian/YAxis.tsx",
-                  "value": 6869
-                },
-                {
-                  "name": "XAxis.tsx",
-                  "fullPath": "src/cartesian/XAxis.tsx",
-                  "value": 6744
+                  "value": 15339
                 },
                 {
                   "name": "LineDrawShape.tsx",
                   "fullPath": "src/cartesian/LineDrawShape.tsx",
-                  "value": 6072
+                  "value": 7932
+                },
+                {
+                  "name": "getCartesianPosition.tsx",
+                  "fullPath": "src/cartesian/getCartesianPosition.tsx",
+                  "value": 7222
+                },
+                {
+                  "name": "YAxis.tsx",
+                  "fullPath": "src/cartesian/YAxis.tsx",
+                  "value": 7017
+                },
+                {
+                  "name": "XAxis.tsx",
+                  "fullPath": "src/cartesian/XAxis.tsx",
+                  "value": 6892
                 },
                 {
                   "name": "getEquidistantTicks.ts",
@@ -789,17 +809,22 @@
                 {
                   "name": "GraphicalItemClipPath.tsx",
                   "fullPath": "src/cartesian/GraphicalItemClipPath.tsx",
-                  "value": 2630
+                  "value": 2648
                 },
                 {
                   "name": "useAnimatedLineLength.ts",
                   "fullPath": "src/cartesian/useAnimatedLineLength.ts",
-                  "value": 2150
+                  "value": 2635
                 },
                 {
                   "name": "cartesianPositionToCSSTranslate.tsx",
                   "fullPath": "src/cartesian/cartesianPositionToCSSTranslate.tsx",
                   "value": 1213
+                },
+                {
+                  "name": "lineLengths.ts",
+                  "fullPath": "src/cartesian/lineLengths.ts",
+                  "value": 511
                 },
                 {
                   "name": "cartesianViewBoxToTrapezoid.tsx",
@@ -811,12 +836,12 @@
             {
               "name": "component",
               "fullPath": "src/component",
-              "value": 66535,
+              "value": 67471,
               "children": [
                 {
                   "name": "Text.tsx",
                   "fullPath": "src/component/Text.tsx",
-                  "value": 22365
+                  "value": 22407
                 },
                 {
                   "name": "Label.tsx",
@@ -826,17 +851,17 @@
                 {
                   "name": "DefaultLegendContent.tsx",
                   "fullPath": "src/component/DefaultLegendContent.tsx",
-                  "value": 9990
+                  "value": 10049
                 },
                 {
                   "name": "Legend.tsx",
                   "fullPath": "src/component/Legend.tsx",
-                  "value": 8379
+                  "value": 8632
                 },
                 {
                   "name": "LabelList.tsx",
                   "fullPath": "src/component/LabelList.tsx",
-                  "value": 7562
+                  "value": 8144
                 },
                 {
                   "name": "ActivePoints.tsx",
@@ -863,22 +888,32 @@
             {
               "name": "animation",
               "fullPath": "src/animation",
-              "value": 32663,
+              "value": 39691,
               "children": [
                 {
                   "name": "AnimationHandle.ts",
                   "fullPath": "src/animation/AnimationHandle.ts",
-                  "value": 7992
+                  "value": 7985
                 },
                 {
                   "name": "matchBy.ts",
                   "fullPath": "src/animation/matchBy.ts",
-                  "value": 5919
+                  "value": 5890
                 },
                 {
                   "name": "easing.ts",
                   "fullPath": "src/animation/easing.ts",
-                  "value": 5288
+                  "value": 5391
+                },
+                {
+                  "name": "zoomAnimationRegistry.tsx",
+                  "fullPath": "src/animation/zoomAnimationRegistry.tsx",
+                  "value": 5299
+                },
+                {
+                  "name": "AnimatedItems.tsx",
+                  "fullPath": "src/animation/AnimatedItems.tsx",
+                  "value": 4689
                 },
                 {
                   "name": "useAnimationStartSnapshot.ts",
@@ -886,14 +921,9 @@
                   "value": 4279
                 },
                 {
-                  "name": "AnimatedItems.tsx",
-                  "fullPath": "src/animation/AnimatedItems.tsx",
-                  "value": 3729
-                },
-                {
                   "name": "JavascriptAnimate.tsx",
                   "fullPath": "src/animation/JavascriptAnimate.tsx",
-                  "value": 1601
+                  "value": 2303
                 },
                 {
                   "name": "useAnimationController.tsx",
@@ -972,22 +1002,22 @@
             {
               "name": "chart",
               "fullPath": "src/chart",
-              "value": 16852,
+              "value": 17137,
               "children": [
                 {
                   "name": "RechartsWrapper.tsx",
                   "fullPath": "src/chart/RechartsWrapper.tsx",
-                  "value": 12480
+                  "value": 12479
                 },
                 {
                   "name": "CartesianChart.tsx",
                   "fullPath": "src/chart/CartesianChart.tsx",
-                  "value": 2318
+                  "value": 2397
                 },
                 {
                   "name": "CategoricalChart.tsx",
                   "fullPath": "src/chart/CategoricalChart.tsx",
-                  "value": 1557
+                  "value": 1764
                 },
                 {
                   "name": "LineChart.tsx",
@@ -999,12 +1029,12 @@
             {
               "name": "shape",
               "fullPath": "src/shape",
-              "value": 14614,
+              "value": 15004,
               "children": [
                 {
                   "name": "Curve.tsx",
                   "fullPath": "src/shape/Curve.tsx",
-                  "value": 5163
+                  "value": 5284
                 },
                 {
                   "name": "Symbols.tsx",
@@ -1019,14 +1049,14 @@
                 {
                   "name": "Dot.tsx",
                   "fullPath": "src/shape/Dot.tsx",
-                  "value": 1155
+                  "value": 1424
                 }
               ]
             },
             {
               "name": "zIndex",
               "fullPath": "src/zIndex",
-              "value": 12470,
+              "value": 12600,
               "children": [
                 {
                   "name": "ZIndexLayer.tsx",
@@ -1036,7 +1066,7 @@
                 {
                   "name": "DefaultZIndexes.tsx",
                   "fullPath": "src/zIndex/DefaultZIndexes.tsx",
-                  "value": 2782
+                  "value": 2798
                 },
                 {
                   "name": "labelBackgroundZIndex.tsx",
@@ -1046,7 +1076,7 @@
                 {
                   "name": "ZIndexPortal.tsx",
                   "fullPath": "src/zIndex/ZIndexPortal.tsx",
-                  "value": 1463
+                  "value": 1577
                 },
                 {
                   "name": "zIndexSelectors.ts",
@@ -1056,14 +1086,26 @@
               ]
             },
             {
+              "name": "synchronisation",
+              "fullPath": "src/synchronisation",
+              "value": 12536,
+              "children": [
+                {
+                  "name": "useChartSynchronisation.tsx",
+                  "fullPath": "src/synchronisation/useChartSynchronisation.tsx",
+                  "value": 12536
+                }
+              ]
+            },
+            {
               "name": "context",
               "fullPath": "src/context",
-              "value": 9328,
+              "value": 9370,
               "children": [
                 {
                   "name": "chartLayoutContext.tsx",
                   "fullPath": "src/context/chartLayoutContext.tsx",
-                  "value": 7375
+                  "value": 7417
                 },
                 {
                   "name": "chartDataContext.tsx",
@@ -1108,18 +1150,6 @@
               ]
             },
             {
-              "name": "synchronisation",
-              "fullPath": "src/synchronisation",
-              "value": 9161,
-              "children": [
-                {
-                  "name": "useChartSynchronisation.tsx",
-                  "fullPath": "src/synchronisation/useChartSynchronisation.tsx",
-                  "value": 9161
-                }
-              ]
-            },
-            {
               "name": "fill",
               "fullPath": "src/fill",
               "value": 6064,
@@ -1134,12 +1164,12 @@
             {
               "name": "container",
               "fullPath": "src/container",
-              "value": 5197,
+              "value": 5699,
               "children": [
                 {
                   "name": "RootSurface.tsx",
                   "fullPath": "src/container/RootSurface.tsx",
-                  "value": 2507
+                  "value": 3009
                 },
                 {
                   "name": "ClipPathProvider.tsx",
@@ -1190,406 +1220,53 @@
         {
           "name": "node_modules",
           "fullPath": "node_modules",
-          "value": 404157,
+          "value": 346606,
           "children": [
             {
               "name": "@reduxjs",
               "fullPath": "node_modules/@reduxjs",
-              "value": 73113,
+              "value": 73515,
               "children": [
                 {
                   "name": "toolkit",
                   "fullPath": "node_modules/@reduxjs/toolkit",
-                  "value": 73113,
+                  "value": 73515,
                   "children": [
                     {
                       "name": "dist",
                       "fullPath": "node_modules/@reduxjs/toolkit/dist",
-                      "value": 60435,
+                      "value": 60845,
                       "children": [
                         {
                           "name": "redux-toolkit.esm.js",
                           "fullPath": "node_modules/@reduxjs/toolkit/dist/redux-toolkit.esm.js",
-                          "value": 60435
+                          "value": 60845
                         }
                       ]
                     },
                     {
                       "name": "node_modules",
                       "fullPath": "node_modules/@reduxjs/toolkit/node_modules",
-                      "value": 12678,
+                      "value": 12670,
                       "children": [
                         {
                           "name": "immer",
                           "fullPath": "node_modules/@reduxjs/toolkit/node_modules/immer",
-                          "value": 12678,
+                          "value": 12670,
                           "children": [
                             {
                               "name": "dist",
                               "fullPath": "node_modules/@reduxjs/toolkit/node_modules/immer/dist",
-                              "value": 12678,
+                              "value": 12670,
                               "children": [
                                 {
                                   "name": "immer.esm.mjs",
                                   "fullPath": "node_modules/@reduxjs/toolkit/node_modules/immer/dist/immer.esm.mjs",
-                                  "value": 12678
+                                  "value": 12670
                                 }
                               ]
                             }
                           ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": "es-toolkit",
-              "fullPath": "node_modules/es-toolkit",
-              "value": 62028,
-              "children": [
-                {
-                  "name": "dist",
-                  "fullPath": "node_modules/es-toolkit/dist",
-                  "value": 62028,
-                  "children": [
-                    {
-                      "name": "compat",
-                      "fullPath": "node_modules/es-toolkit/dist/compat",
-                      "value": 38047,
-                      "children": [
-                        {
-                          "name": "predicate",
-                          "fullPath": "node_modules/es-toolkit/dist/compat/predicate",
-                          "value": 14219,
-                          "children": [
-                            {
-                              "name": "isMatchWith.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/isMatchWith.mjs",
-                              "value": 6248
-                            },
-                            {
-                              "name": "matchesProperty.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/matchesProperty.mjs",
-                              "value": 1666
-                            },
-                            {
-                              "name": "matches.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/matches.mjs",
-                              "value": 990
-                            },
-                            {
-                              "name": "isObject.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/isObject.mjs",
-                              "value": 979
-                            },
-                            {
-                              "name": "isMatch.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/isMatch.mjs",
-                              "value": 977
-                            },
-                            {
-                              "name": "isArguments.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/isArguments.mjs",
-                              "value": 956
-                            },
-                            {
-                              "name": "isObjectLike.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/isObjectLike.mjs",
-                              "value": 883
-                            },
-                            {
-                              "name": "isArrayLikeObject.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/isArrayLikeObject.mjs",
-                              "value": 520
-                            },
-                            {
-                              "name": "isArrayLike.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/isArrayLike.mjs",
-                              "value": 518
-                            },
-                            {
-                              "name": "isSymbol.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/isSymbol.mjs",
-                              "value": 482
-                            }
-                          ]
-                        },
-                        {
-                          "name": "object",
-                          "fullPath": "node_modules/es-toolkit/dist/compat/object",
-                          "value": 7542,
-                          "children": [
-                            {
-                              "name": "get.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/object/get.mjs",
-                              "value": 1854
-                            },
-                            {
-                              "name": "cloneDeepWith.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/object/cloneDeepWith.mjs",
-                              "value": 1852
-                            },
-                            {
-                              "name": "has.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/object/has.mjs",
-                              "value": 1689
-                            },
-                            {
-                              "name": "cloneDeep.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/object/cloneDeep.mjs",
-                              "value": 1404
-                            },
-                            {
-                              "name": "property.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/object/property.mjs",
-                              "value": 743
-                            }
-                          ]
-                        },
-                        {
-                          "name": "util",
-                          "fullPath": "node_modules/es-toolkit/dist/compat/util",
-                          "value": 5958,
-                          "children": [
-                            {
-                              "name": "toPath.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/util/toPath.mjs",
-                              "value": 1864
-                            },
-                            {
-                              "name": "iteratee.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/util/iteratee.mjs",
-                              "value": 1697
-                            },
-                            {
-                              "name": "toString.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/util/toString.mjs",
-                              "value": 772
-                            },
-                            {
-                              "name": "toFinite.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/util/toFinite.mjs",
-                              "value": 614
-                            },
-                            {
-                              "name": "toNumber.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/util/toNumber.mjs",
-                              "value": 513
-                            },
-                            {
-                              "name": "eq.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/util/eq.mjs",
-                              "value": 498
-                            }
-                          ]
-                        },
-                        {
-                          "name": "_internal",
-                          "fullPath": "node_modules/es-toolkit/dist/compat/_internal",
-                          "value": 5428,
-                          "children": [
-                            {
-                              "name": "tags.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/tags.mjs",
-                              "value": 1132
-                            },
-                            {
-                              "name": "isDeepKey.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/isDeepKey.mjs",
-                              "value": 1104
-                            },
-                            {
-                              "name": "isKey.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/isKey.mjs",
-                              "value": 979
-                            },
-                            {
-                              "name": "compareValues.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/compareValues.mjs",
-                              "value": 577
-                            },
-                            {
-                              "name": "toKey.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/toKey.mjs",
-                              "value": 388
-                            },
-                            {
-                              "name": "getTag.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/getTag.mjs",
-                              "value": 369
-                            },
-                            {
-                              "name": "isIndex.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/isIndex.mjs",
-                              "value": 348
-                            },
-                            {
-                              "name": "isIterateeCall.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/isIterateeCall.mjs",
-                              "value": 330
-                            },
-                            {
-                              "name": "getSymbols.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/getSymbols.mjs",
-                              "value": 201
-                            }
-                          ]
-                        },
-                        {
-                          "name": "array",
-                          "fullPath": "node_modules/es-toolkit/dist/compat/array",
-                          "value": 3855,
-                          "children": [
-                            {
-                              "name": "orderBy.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/array/orderBy.mjs",
-                              "value": 3291
-                            },
-                            {
-                              "name": "sortBy.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/array/sortBy.mjs",
-                              "value": 366
-                            },
-                            {
-                              "name": "uniqBy.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/array/uniqBy.mjs",
-                              "value": 198
-                            }
-                          ]
-                        },
-                        {
-                          "name": "math",
-                          "fullPath": "node_modules/es-toolkit/dist/compat/math",
-                          "value": 1045,
-                          "children": [
-                            {
-                              "name": "range.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/math/range.mjs",
-                              "value": 1045
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "name": "predicate",
-                      "fullPath": "node_modules/es-toolkit/dist/predicate",
-                      "value": 10834,
-                      "children": [
-                        {
-                          "name": "isEqualWith.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/predicate/isEqualWith.mjs",
-                          "value": 5643
-                        },
-                        {
-                          "name": "isPlainObject.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/predicate/isPlainObject.mjs",
-                          "value": 1705
-                        },
-                        {
-                          "name": "isLength.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/predicate/isLength.mjs",
-                          "value": 851
-                        },
-                        {
-                          "name": "isPrimitive.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/predicate/isPrimitive.mjs",
-                          "value": 815
-                        },
-                        {
-                          "name": "isBuffer.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/predicate/isBuffer.mjs",
-                          "value": 752
-                        },
-                        {
-                          "name": "isEqual.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/predicate/isEqual.mjs",
-                          "value": 570
-                        },
-                        {
-                          "name": "isTypedArray.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/predicate/isTypedArray.mjs",
-                          "value": 498
-                        }
-                      ]
-                    },
-                    {
-                      "name": "object",
-                      "fullPath": "node_modules/es-toolkit/dist/object",
-                      "value": 8211,
-                      "children": [
-                        {
-                          "name": "cloneDeepWith.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/object/cloneDeepWith.mjs",
-                          "value": 6740
-                        },
-                        {
-                          "name": "cloneDeep.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/object/cloneDeep.mjs",
-                          "value": 1471
-                        }
-                      ]
-                    },
-                    {
-                      "name": "array",
-                      "fullPath": "node_modules/es-toolkit/dist/array",
-                      "value": 2164,
-                      "children": [
-                        {
-                          "name": "uniqBy.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/array/uniqBy.mjs",
-                          "value": 1199
-                        },
-                        {
-                          "name": "flatten.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/array/flatten.mjs",
-                          "value": 965
-                        }
-                      ]
-                    },
-                    {
-                      "name": "function",
-                      "fullPath": "node_modules/es-toolkit/dist/function",
-                      "value": 2024,
-                      "children": [
-                        {
-                          "name": "once.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/function/once.mjs",
-                          "value": 742
-                        },
-                        {
-                          "name": "ary.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/function/ary.mjs",
-                          "value": 631
-                        },
-                        {
-                          "name": "identity.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/function/identity.mjs",
-                          "value": 401
-                        },
-                        {
-                          "name": "noop.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/function/noop.mjs",
-                          "value": 250
-                        }
-                      ]
-                    },
-                    {
-                      "name": "_internal",
-                      "fullPath": "node_modules/es-toolkit/dist/_internal",
-                      "value": 748,
-                      "children": [
-                        {
-                          "name": "isUnsafeProperty.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/_internal/isUnsafeProperty.mjs",
-                          "value": 493
-                        },
-                        {
-                          "name": "globalThis.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/_internal/globalThis.mjs",
-                          "value": 255
                         }
                       ]
                     }
@@ -1606,6 +1283,262 @@
                   "name": "decimal.mjs",
                   "fullPath": "node_modules/decimal.js-light/decimal.mjs",
                   "value": 49559
+                }
+              ]
+            },
+            {
+              "name": "es-toolkit",
+              "fullPath": "node_modules/es-toolkit",
+              "value": 32274,
+              "children": [
+                {
+                  "name": "dist",
+                  "fullPath": "node_modules/es-toolkit/dist",
+                  "value": 32274,
+                  "children": [
+                    {
+                      "name": "compat",
+                      "fullPath": "node_modules/es-toolkit/dist/compat",
+                      "value": 17713,
+                      "children": [
+                        {
+                          "name": "_internal",
+                          "fullPath": "node_modules/es-toolkit/dist/compat/_internal",
+                          "value": 6843,
+                          "children": [
+                            {
+                              "name": "isDeepKey.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/isDeepKey.mjs",
+                              "value": 1097
+                            },
+                            {
+                              "name": "tags.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/tags.mjs",
+                              "value": 1082
+                            },
+                            {
+                              "name": "isKey.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/isKey.mjs",
+                              "value": 972
+                            },
+                            {
+                              "name": "baseToString.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/baseToString.mjs",
+                              "value": 695
+                            },
+                            {
+                              "name": "compareValues.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/compareValues.mjs",
+                              "value": 570
+                            },
+                            {
+                              "name": "toKey.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/toKey.mjs",
+                              "value": 536
+                            },
+                            {
+                              "name": "hasOwn.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/hasOwn.mjs",
+                              "value": 439
+                            },
+                            {
+                              "name": "getTag.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/getTag.mjs",
+                              "value": 362
+                            },
+                            {
+                              "name": "isIndex.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/isIndex.mjs",
+                              "value": 341
+                            },
+                            {
+                              "name": "isIterateeCall.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/isIterateeCall.mjs",
+                              "value": 323
+                            },
+                            {
+                              "name": "objectValues.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/objectValues.mjs",
+                              "value": 232
+                            },
+                            {
+                              "name": "getSymbols.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/getSymbols.mjs",
+                              "value": 194
+                            }
+                          ]
+                        },
+                        {
+                          "name": "array",
+                          "fullPath": "node_modules/es-toolkit/dist/compat/array",
+                          "value": 3715,
+                          "children": [
+                            {
+                              "name": "orderBy.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/array/orderBy.mjs",
+                              "value": 3356
+                            },
+                            {
+                              "name": "sortBy.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/array/sortBy.mjs",
+                              "value": 359
+                            }
+                          ]
+                        },
+                        {
+                          "name": "util",
+                          "fullPath": "node_modules/es-toolkit/dist/compat/util",
+                          "value": 3306,
+                          "children": [
+                            {
+                              "name": "toPath.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/util/toPath.mjs",
+                              "value": 2247
+                            },
+                            {
+                              "name": "toString.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/util/toString.mjs",
+                              "value": 568
+                            },
+                            {
+                              "name": "eq.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/util/eq.mjs",
+                              "value": 491
+                            }
+                          ]
+                        },
+                        {
+                          "name": "predicate",
+                          "fullPath": "node_modules/es-toolkit/dist/compat/predicate",
+                          "value": 1958,
+                          "children": [
+                            {
+                              "name": "isObject.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/isObject.mjs",
+                              "value": 972
+                            },
+                            {
+                              "name": "isArrayLike.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/isArrayLike.mjs",
+                              "value": 511
+                            },
+                            {
+                              "name": "isSymbol.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/isSymbol.mjs",
+                              "value": 475
+                            }
+                          ]
+                        },
+                        {
+                          "name": "object",
+                          "fullPath": "node_modules/es-toolkit/dist/compat/object",
+                          "value": 1891,
+                          "children": [
+                            {
+                              "name": "get.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/object/get.mjs",
+                              "value": 1891
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "name": "predicate",
+                      "fullPath": "node_modules/es-toolkit/dist/predicate",
+                      "value": 9535,
+                      "children": [
+                        {
+                          "name": "isEqualWith.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/predicate/isEqualWith.mjs",
+                          "value": 5681
+                        },
+                        {
+                          "name": "isPlainObject.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/predicate/isPlainObject.mjs",
+                          "value": 1700
+                        },
+                        {
+                          "name": "isLength.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/predicate/isLength.mjs",
+                          "value": 844
+                        },
+                        {
+                          "name": "isBuffer.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/predicate/isBuffer.mjs",
+                          "value": 745
+                        },
+                        {
+                          "name": "isEqual.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/predicate/isEqual.mjs",
+                          "value": 565
+                        }
+                      ]
+                    },
+                    {
+                      "name": "array",
+                      "fullPath": "node_modules/es-toolkit/dist/array",
+                      "value": 2148,
+                      "children": [
+                        {
+                          "name": "uniqBy.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/array/uniqBy.mjs",
+                          "value": 1190
+                        },
+                        {
+                          "name": "flatten.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/array/flatten.mjs",
+                          "value": 958
+                        }
+                      ]
+                    },
+                    {
+                      "name": "function",
+                      "fullPath": "node_modules/es-toolkit/dist/function",
+                      "value": 989,
+                      "children": [
+                        {
+                          "name": "once.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/function/once.mjs",
+                          "value": 744
+                        },
+                        {
+                          "name": "noop.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/function/noop.mjs",
+                          "value": 245
+                        }
+                      ]
+                    },
+                    {
+                      "name": "math",
+                      "fullPath": "node_modules/es-toolkit/dist/math",
+                      "value": 969,
+                      "children": [
+                        {
+                          "name": "range.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/math/range.mjs",
+                          "value": 969
+                        }
+                      ]
+                    },
+                    {
+                      "name": "_internal",
+                      "fullPath": "node_modules/es-toolkit/dist/_internal",
+                      "value": 920,
+                      "children": [
+                        {
+                          "name": "isUnsafeProperty.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/_internal/isUnsafeProperty.mjs",
+                          "value": 672
+                        },
+                        {
+                          "name": "globalThis.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/_internal/globalThis.mjs",
+                          "value": 248
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -1728,25 +1661,6 @@
                       "name": "number.js",
                       "fullPath": "node_modules/d3-scale/src/number.js",
                       "value": 37
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": "immer",
-              "fullPath": "node_modules/immer",
-              "value": 27831,
-              "children": [
-                {
-                  "name": "dist",
-                  "fullPath": "node_modules/immer/dist",
-                  "value": 27831,
-                  "children": [
-                    {
-                      "name": "immer.mjs",
-                      "fullPath": "node_modules/immer/dist/immer.mjs",
-                      "value": 27831
                     }
                   ]
                 }
@@ -2574,25 +2488,6 @@
                       "name": "index.js",
                       "fullPath": "node_modules/internmap/src/index.js",
                       "value": 1175
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": "clsx",
-              "fullPath": "node_modules/clsx",
-              "value": 368,
-              "children": [
-                {
-                  "name": "dist",
-                  "fullPath": "node_modules/clsx/dist",
-                  "value": 368,
-                  "children": [
-                    {
-                      "name": "clsx.mjs",
-                      "fullPath": "node_modules/clsx/dist/clsx.mjs",
-                      "value": 368
                     }
                   ]
                 }
@@ -2664,70 +2559,80 @@
   },
   "sunburst": {
     "examplePath": "www/src/views/IndexView/IndexLineChart.tsx",
-    "totalSize": 1015443,
-    "totalSizeLabel": "991.64 KB",
-    "moduleCount": 386,
-    "generatedAt": "2026-11-21T17:10:31.002Z",
+    "totalSize": 993154,
+    "totalSizeLabel": "969.88 KB",
+    "moduleCount": 372,
+    "generatedAt": "2026-12-11T13:50:49.629Z",
     "stages": [
       {
         "stage": "es6-folder",
-        "bytes": 1667166,
-        "humanReadableSize": "1.59 MB",
+        "bytes": 1874748,
+        "humanReadableSize": "1.79 MB",
         "reductionFromBaselinePercent": 0
       },
       {
         "stage": "tree-shaken",
-        "bytes": 1018368,
-        "humanReadableSize": "994.50 KB",
+        "bytes": 996111,
+        "humanReadableSize": "972.76 KB",
         "reductionFromBaselinePercent": 0
       },
       {
         "stage": "minified",
-        "bytes": 327120,
-        "humanReadableSize": "319.45 KB",
-        "reductionFromBaselinePercent": 67.88
+        "bytes": 317243,
+        "humanReadableSize": "309.81 KB",
+        "reductionFromBaselinePercent": 68.15
       },
       {
         "stage": "minified+gzip",
-        "bytes": 107237,
-        "humanReadableSize": "104.72 KB",
-        "reductionFromBaselinePercent": 89.47
+        "bytes": 104372,
+        "humanReadableSize": "101.93 KB",
+        "reductionFromBaselinePercent": 89.52
       }
     ],
     "tree": {
       "name": "bundle",
       "fullPath": "bundle",
-      "value": 1015443,
+      "value": 993154,
       "children": [
         {
           "name": "src",
           "fullPath": "src",
-          "value": 610245,
+          "value": 645507,
           "children": [
             {
               "name": "state",
               "fullPath": "src/state",
-              "value": 193873,
+              "value": 205784,
               "children": [
                 {
                   "name": "selectors",
                   "fullPath": "src/state/selectors",
-                  "value": 121707,
+                  "value": 127808,
                   "children": [
                     {
                       "name": "axisSelectors.ts",
                       "fullPath": "src/state/selectors/axisSelectors.ts",
-                      "value": 58594
+                      "value": 59069
                     },
                     {
                       "name": "combiners",
                       "fullPath": "src/state/selectors/combiners",
-                      "value": 21153,
+                      "value": 25312,
                       "children": [
                         {
                           "name": "combineTooltipPayload.ts",
                           "fullPath": "src/state/selectors/combiners/combineTooltipPayload.ts",
-                          "value": 7025
+                          "value": 7292
+                        },
+                        {
+                          "name": "combinePlaceTooltipIndex.ts",
+                          "fullPath": "src/state/selectors/combiners/combinePlaceTooltipIndex.ts",
+                          "value": 3044
+                        },
+                        {
+                          "name": "combineTooltipInteractionState.ts",
+                          "fullPath": "src/state/selectors/combiners/combineTooltipInteractionState.ts",
+                          "value": 2655
                         },
                         {
                           "name": "combineActiveTooltipIndex.ts",
@@ -2747,12 +2652,7 @@
                         {
                           "name": "combineDisplayedStackedData.ts",
                           "fullPath": "src/state/selectors/combiners/combineDisplayedStackedData.ts",
-                          "value": 1822
-                        },
-                        {
-                          "name": "combineTooltipInteractionState.ts",
-                          "fullPath": "src/state/selectors/combiners/combineTooltipInteractionState.ts",
-                          "value": 1708
+                          "value": 1723
                         },
                         {
                           "name": "combineConfiguredScale.ts",
@@ -2789,7 +2689,7 @@
                     {
                       "name": "tooltipSelectors.ts",
                       "fullPath": "src/state/selectors/tooltipSelectors.ts",
-                      "value": 14194
+                      "value": 14310
                     },
                     {
                       "name": "polarAxisSelectors.ts",
@@ -2799,7 +2699,7 @@
                     {
                       "name": "selectors.ts",
                       "fullPath": "src/state/selectors/selectors.ts",
-                      "value": 3918
+                      "value": 3943
                     },
                     {
                       "name": "effectiveDataKeySelectors.ts",
@@ -2809,7 +2709,7 @@
                     {
                       "name": "selectChartOffsetInternal.ts",
                       "fullPath": "src/state/selectors/selectChartOffsetInternal.ts",
-                      "value": 3000
+                      "value": 3015
                     },
                     {
                       "name": "dataSelectors.ts",
@@ -2820,6 +2720,11 @@
                       "name": "lineSelectors.ts",
                       "fullPath": "src/state/selectors/lineSelectors.ts",
                       "value": 2681
+                    },
+                    {
+                      "name": "zoomSelectors.ts",
+                      "fullPath": "src/state/selectors/zoomSelectors.ts",
+                      "value": 1621
                     },
                     {
                       "name": "touchSelectors.ts",
@@ -2837,11 +2742,6 @@
                       "value": 733
                     },
                     {
-                      "name": "brushSelectors.ts",
-                      "fullPath": "src/state/selectors/brushSelectors.ts",
-                      "value": 497
-                    },
-                    {
                       "name": "selectTooltipAxisType.ts",
                       "fullPath": "src/state/selectors/selectTooltipAxisType.ts",
                       "value": 462
@@ -2850,6 +2750,11 @@
                       "name": "rootPropsSelectors.ts",
                       "fullPath": "src/state/selectors/rootPropsSelectors.ts",
                       "value": 451
+                    },
+                    {
+                      "name": "brushSelectors.ts",
+                      "fullPath": "src/state/selectors/brushSelectors.ts",
+                      "value": 447
                     },
                     {
                       "name": "selectPlotArea.ts",
@@ -2870,11 +2775,6 @@
                       "name": "selectActivePropsFromChartPointer.ts",
                       "fullPath": "src/state/selectors/selectActivePropsFromChartPointer.ts",
                       "value": 337
-                    },
-                    {
-                      "name": "zoomSelectors.ts",
-                      "fullPath": "src/state/selectors/zoomSelectors.ts",
-                      "value": 260
                     },
                     {
                       "name": "selectAllAxes.ts",
@@ -2934,19 +2834,24 @@
                   ]
                 },
                 {
-                  "name": "tooltipSlice.ts",
-                  "fullPath": "src/state/tooltipSlice.ts",
-                  "value": 7703
-                },
-                {
                   "name": "keyboardEventsMiddleware.ts",
                   "fullPath": "src/state/keyboardEventsMiddleware.ts",
-                  "value": 6631
+                  "value": 9094
+                },
+                {
+                  "name": "tooltipSlice.ts",
+                  "fullPath": "src/state/tooltipSlice.ts",
+                  "value": 7731
                 },
                 {
                   "name": "cartesianAxisSlice.ts",
                   "fullPath": "src/state/cartesianAxisSlice.ts",
-                  "value": 6468
+                  "value": 6553
+                },
+                {
+                  "name": "touchEventsMiddleware.ts",
+                  "fullPath": "src/state/touchEventsMiddleware.ts",
+                  "value": 5696
                 },
                 {
                   "name": "mouseEventsMiddleware.ts",
@@ -2959,19 +2864,14 @@
                   "value": 5218
                 },
                 {
-                  "name": "touchEventsMiddleware.ts",
-                  "fullPath": "src/state/touchEventsMiddleware.ts",
-                  "value": 4468
+                  "name": "zIndexSlice.ts",
+                  "fullPath": "src/state/zIndexSlice.ts",
+                  "value": 3301
                 },
                 {
                   "name": "store.ts",
                   "fullPath": "src/state/store.ts",
-                  "value": 3366
-                },
-                {
-                  "name": "zIndexSlice.ts",
-                  "fullPath": "src/state/zIndexSlice.ts",
-                  "value": 3301
+                  "value": 3289
                 },
                 {
                   "name": "chartDataSlice.ts",
@@ -2979,14 +2879,14 @@
                   "value": 3195
                 },
                 {
+                  "name": "zoomSlice.ts",
+                  "fullPath": "src/state/zoomSlice.ts",
+                  "value": 2270
+                },
+                {
                   "name": "graphicalItemsSlice.ts",
                   "fullPath": "src/state/graphicalItemsSlice.ts",
                   "value": 2231
-                },
-                {
-                  "name": "zoomSlice.ts",
-                  "fullPath": "src/state/zoomSlice.ts",
-                  "value": 2148
                 },
                 {
                   "name": "legendSlice.ts",
@@ -2996,7 +2896,12 @@
                 {
                   "name": "hooks.ts",
                   "fullPath": "src/state/hooks.ts",
-                  "value": 1624
+                  "value": 2075
+                },
+                {
+                  "name": "keyboardTooltipVisibility.ts",
+                  "fullPath": "src/state/keyboardTooltipVisibility.ts",
+                  "value": 1648
                 },
                 {
                   "name": "RechartsStoreProvider.tsx",
@@ -3044,14 +2949,14 @@
                   "value": 980
                 },
                 {
-                  "name": "zoomSettingsSlice.ts",
-                  "fullPath": "src/state/zoomSettingsSlice.ts",
-                  "value": 952
-                },
-                {
                   "name": "layoutSlice.ts",
                   "fullPath": "src/state/layoutSlice.ts",
                   "value": 949
+                },
+                {
+                  "name": "brushSlice.ts",
+                  "fullPath": "src/state/brushSlice.ts",
+                  "value": 878
                 },
                 {
                   "name": "SetLegendPayload.ts",
@@ -3086,14 +2991,19 @@
                   "value": 633
                 },
                 {
-                  "name": "brushSlice.ts",
-                  "fullPath": "src/state/brushSlice.ts",
-                  "value": 631
-                },
-                {
                   "name": "polarOptionsSlice.ts",
                   "fullPath": "src/state/polarOptionsSlice.ts",
-                  "value": 610
+                  "value": 592
+                },
+                {
+                  "name": "ReportEventSettings.tsx",
+                  "fullPath": "src/state/ReportEventSettings.tsx",
+                  "value": 457
+                },
+                {
+                  "name": "ReportChartProps.tsx",
+                  "fullPath": "src/state/ReportChartProps.tsx",
+                  "value": 419
                 },
                 {
                   "name": "reduxDevtoolsJsonStringifyReplacer.ts",
@@ -3101,41 +3011,36 @@
                   "value": 353
                 },
                 {
-                  "name": "ReportEventSettings.tsx",
-                  "fullPath": "src/state/ReportEventSettings.tsx",
-                  "value": 268
-                },
-                {
-                  "name": "ReportChartProps.tsx",
-                  "fullPath": "src/state/ReportChartProps.tsx",
-                  "value": 169
+                  "name": "castDraft.ts",
+                  "fullPath": "src/state/castDraft.ts",
+                  "value": 146
                 }
               ]
             },
             {
               "name": "util",
               "fullPath": "src/util",
-              "value": 120638,
+              "value": 125739,
               "children": [
                 {
                   "name": "scale",
                   "fullPath": "src/util/scale",
-                  "value": 16234,
+                  "value": 17253,
                   "children": [
                     {
                       "name": "getNiceTickValues.ts",
                       "fullPath": "src/util/scale/getNiceTickValues.ts",
-                      "value": 10767
+                      "value": 10841
                     },
                     {
                       "name": "createCategoricalInverse.ts",
                       "fullPath": "src/util/scale/createCategoricalInverse.ts",
-                      "value": 1964
+                      "value": 2895
                     },
                     {
                       "name": "RechartsScale.ts",
                       "fullPath": "src/util/scale/RechartsScale.ts",
-                      "value": 1806
+                      "value": 1820
                     },
                     {
                       "name": "util",
@@ -3154,24 +3059,12 @@
                 {
                   "name": "ChartUtils.ts",
                   "fullPath": "src/util/ChartUtils.ts",
-                  "value": 14440
+                  "value": 14438
                 },
                 {
-                  "name": "zoom",
-                  "fullPath": "src/util/zoom",
-                  "value": 8478,
-                  "children": [
-                    {
-                      "name": "viewport.ts",
-                      "fullPath": "src/util/zoom/viewport.ts",
-                      "value": 5109
-                    },
-                    {
-                      "name": "transform.ts",
-                      "fullPath": "src/util/zoom/transform.ts",
-                      "value": 3369
-                    }
-                  ]
+                  "name": "useElementSize.ts",
+                  "fullPath": "src/util/useElementSize.ts",
+                  "value": 6737
                 },
                 {
                   "name": "svgPropertiesNoEvents.ts",
@@ -3184,24 +3077,46 @@
                   "value": 6694
                 },
                 {
+                  "name": "zoom",
+                  "fullPath": "src/util/zoom",
+                  "value": 6146,
+                  "children": [
+                    {
+                      "name": "viewport.ts",
+                      "fullPath": "src/util/zoom/viewport.ts",
+                      "value": 3950
+                    },
+                    {
+                      "name": "projection.ts",
+                      "fullPath": "src/util/zoom/projection.ts",
+                      "value": 1387
+                    },
+                    {
+                      "name": "zoomSupport.ts",
+                      "fullPath": "src/util/zoom/zoomSupport.ts",
+                      "value": 809
+                    }
+                  ]
+                },
+                {
                   "name": "getActiveCoordinate.ts",
                   "fullPath": "src/util/getActiveCoordinate.ts",
                   "value": 5637
                 },
                 {
-                  "name": "propsAreEqual.ts",
-                  "fullPath": "src/util/propsAreEqual.ts",
-                  "value": 5237
+                  "name": "ReduceCSSCalc.ts",
+                  "fullPath": "src/util/ReduceCSSCalc.ts",
+                  "value": 5607
                 },
                 {
                   "name": "DataUtils.ts",
                   "fullPath": "src/util/DataUtils.ts",
-                  "value": 5220
+                  "value": 5401
                 },
                 {
-                  "name": "ReduceCSSCalc.ts",
-                  "fullPath": "src/util/ReduceCSSCalc.ts",
-                  "value": 5145
+                  "name": "propsAreEqual.ts",
+                  "fullPath": "src/util/propsAreEqual.ts",
+                  "value": 5237
                 },
                 {
                   "name": "resolveDefaultProps.tsx",
@@ -3216,12 +3131,7 @@
                 {
                   "name": "types.ts",
                   "fullPath": "src/util/types.ts",
-                  "value": 4033
-                },
-                {
-                  "name": "useElementOffset.ts",
-                  "fullPath": "src/util/useElementOffset.ts",
-                  "value": 3378
+                  "value": 4232
                 },
                 {
                   "name": "excludeEventProps.ts",
@@ -3242,6 +3152,11 @@
                   "name": "DOMUtils.ts",
                   "fullPath": "src/util/DOMUtils.ts",
                   "value": 2400
+                },
+                {
+                  "name": "clsx.ts",
+                  "fullPath": "src/util/clsx.ts",
+                  "value": 2117
                 },
                 {
                   "name": "svgPropertiesAndEvents.ts",
@@ -3326,12 +3241,12 @@
                 {
                   "name": "payload",
                   "fullPath": "src/util/payload",
-                  "value": 481,
+                  "value": 528,
                   "children": [
                     {
                       "name": "getUniqPayload.ts",
                       "fullPath": "src/util/payload/getUniqPayload.ts",
-                      "value": 481
+                      "value": 528
                     }
                   ]
                 },
@@ -3373,6 +3288,11 @@
                   "value": 278
                 },
                 {
+                  "name": "Events.ts",
+                  "fullPath": "src/util/Events.ts",
+                  "value": 200
+                },
+                {
                   "name": "getClassNameFromUnknown.tsx",
                   "fullPath": "src/util/getClassNameFromUnknown.tsx",
                   "value": 171
@@ -3381,11 +3301,6 @@
                   "name": "isWellBehavedNumber.ts",
                   "fullPath": "src/util/isWellBehavedNumber.ts",
                   "value": 160
-                },
-                {
-                  "name": "Events.ts",
-                  "fullPath": "src/util/Events.ts",
-                  "value": 149
                 },
                 {
                   "name": "getSliced.ts",
@@ -3402,12 +3317,12 @@
             {
               "name": "cartesian",
               "fullPath": "src/cartesian",
-              "value": 92910,
+              "value": 98472,
               "children": [
                 {
                   "name": "Line.tsx",
                   "fullPath": "src/cartesian/Line.tsx",
-                  "value": 18192
+                  "value": 20573
                 },
                 {
                   "name": "CartesianGrid.tsx",
@@ -3417,27 +3332,27 @@
                 {
                   "name": "CartesianAxis.tsx",
                   "fullPath": "src/cartesian/CartesianAxis.tsx",
-                  "value": 15343
-                },
-                {
-                  "name": "getCartesianPosition.tsx",
-                  "fullPath": "src/cartesian/getCartesianPosition.tsx",
-                  "value": 7207
-                },
-                {
-                  "name": "YAxis.tsx",
-                  "fullPath": "src/cartesian/YAxis.tsx",
-                  "value": 6869
-                },
-                {
-                  "name": "XAxis.tsx",
-                  "fullPath": "src/cartesian/XAxis.tsx",
-                  "value": 6744
+                  "value": 15339
                 },
                 {
                   "name": "LineDrawShape.tsx",
                   "fullPath": "src/cartesian/LineDrawShape.tsx",
-                  "value": 6072
+                  "value": 7932
+                },
+                {
+                  "name": "getCartesianPosition.tsx",
+                  "fullPath": "src/cartesian/getCartesianPosition.tsx",
+                  "value": 7222
+                },
+                {
+                  "name": "YAxis.tsx",
+                  "fullPath": "src/cartesian/YAxis.tsx",
+                  "value": 7017
+                },
+                {
+                  "name": "XAxis.tsx",
+                  "fullPath": "src/cartesian/XAxis.tsx",
+                  "value": 6892
                 },
                 {
                   "name": "getEquidistantTicks.ts",
@@ -3452,17 +3367,22 @@
                 {
                   "name": "GraphicalItemClipPath.tsx",
                   "fullPath": "src/cartesian/GraphicalItemClipPath.tsx",
-                  "value": 2630
+                  "value": 2648
                 },
                 {
                   "name": "useAnimatedLineLength.ts",
                   "fullPath": "src/cartesian/useAnimatedLineLength.ts",
-                  "value": 2150
+                  "value": 2635
                 },
                 {
                   "name": "cartesianPositionToCSSTranslate.tsx",
                   "fullPath": "src/cartesian/cartesianPositionToCSSTranslate.tsx",
                   "value": 1213
+                },
+                {
+                  "name": "lineLengths.ts",
+                  "fullPath": "src/cartesian/lineLengths.ts",
+                  "value": 511
                 },
                 {
                   "name": "cartesianViewBoxToTrapezoid.tsx",
@@ -3474,12 +3394,12 @@
             {
               "name": "component",
               "fullPath": "src/component",
-              "value": 66535,
+              "value": 67471,
               "children": [
                 {
                   "name": "Text.tsx",
                   "fullPath": "src/component/Text.tsx",
-                  "value": 22365
+                  "value": 22407
                 },
                 {
                   "name": "Label.tsx",
@@ -3489,17 +3409,17 @@
                 {
                   "name": "DefaultLegendContent.tsx",
                   "fullPath": "src/component/DefaultLegendContent.tsx",
-                  "value": 9990
+                  "value": 10049
                 },
                 {
                   "name": "Legend.tsx",
                   "fullPath": "src/component/Legend.tsx",
-                  "value": 8379
+                  "value": 8632
                 },
                 {
                   "name": "LabelList.tsx",
                   "fullPath": "src/component/LabelList.tsx",
-                  "value": 7562
+                  "value": 8144
                 },
                 {
                   "name": "ActivePoints.tsx",
@@ -3526,22 +3446,32 @@
             {
               "name": "animation",
               "fullPath": "src/animation",
-              "value": 32663,
+              "value": 39691,
               "children": [
                 {
                   "name": "AnimationHandle.ts",
                   "fullPath": "src/animation/AnimationHandle.ts",
-                  "value": 7992
+                  "value": 7985
                 },
                 {
                   "name": "matchBy.ts",
                   "fullPath": "src/animation/matchBy.ts",
-                  "value": 5919
+                  "value": 5890
                 },
                 {
                   "name": "easing.ts",
                   "fullPath": "src/animation/easing.ts",
-                  "value": 5288
+                  "value": 5391
+                },
+                {
+                  "name": "zoomAnimationRegistry.tsx",
+                  "fullPath": "src/animation/zoomAnimationRegistry.tsx",
+                  "value": 5299
+                },
+                {
+                  "name": "AnimatedItems.tsx",
+                  "fullPath": "src/animation/AnimatedItems.tsx",
+                  "value": 4689
                 },
                 {
                   "name": "useAnimationStartSnapshot.ts",
@@ -3549,14 +3479,9 @@
                   "value": 4279
                 },
                 {
-                  "name": "AnimatedItems.tsx",
-                  "fullPath": "src/animation/AnimatedItems.tsx",
-                  "value": 3729
-                },
-                {
                   "name": "JavascriptAnimate.tsx",
                   "fullPath": "src/animation/JavascriptAnimate.tsx",
-                  "value": 1601
+                  "value": 2303
                 },
                 {
                   "name": "useAnimationController.tsx",
@@ -3635,22 +3560,22 @@
             {
               "name": "chart",
               "fullPath": "src/chart",
-              "value": 16852,
+              "value": 17137,
               "children": [
                 {
                   "name": "RechartsWrapper.tsx",
                   "fullPath": "src/chart/RechartsWrapper.tsx",
-                  "value": 12480
+                  "value": 12479
                 },
                 {
                   "name": "CartesianChart.tsx",
                   "fullPath": "src/chart/CartesianChart.tsx",
-                  "value": 2318
+                  "value": 2397
                 },
                 {
                   "name": "CategoricalChart.tsx",
                   "fullPath": "src/chart/CategoricalChart.tsx",
-                  "value": 1557
+                  "value": 1764
                 },
                 {
                   "name": "LineChart.tsx",
@@ -3662,12 +3587,12 @@
             {
               "name": "shape",
               "fullPath": "src/shape",
-              "value": 14614,
+              "value": 15004,
               "children": [
                 {
                   "name": "Curve.tsx",
                   "fullPath": "src/shape/Curve.tsx",
-                  "value": 5163
+                  "value": 5284
                 },
                 {
                   "name": "Symbols.tsx",
@@ -3682,14 +3607,14 @@
                 {
                   "name": "Dot.tsx",
                   "fullPath": "src/shape/Dot.tsx",
-                  "value": 1155
+                  "value": 1424
                 }
               ]
             },
             {
               "name": "zIndex",
               "fullPath": "src/zIndex",
-              "value": 12470,
+              "value": 12600,
               "children": [
                 {
                   "name": "ZIndexLayer.tsx",
@@ -3699,7 +3624,7 @@
                 {
                   "name": "DefaultZIndexes.tsx",
                   "fullPath": "src/zIndex/DefaultZIndexes.tsx",
-                  "value": 2782
+                  "value": 2798
                 },
                 {
                   "name": "labelBackgroundZIndex.tsx",
@@ -3709,7 +3634,7 @@
                 {
                   "name": "ZIndexPortal.tsx",
                   "fullPath": "src/zIndex/ZIndexPortal.tsx",
-                  "value": 1463
+                  "value": 1577
                 },
                 {
                   "name": "zIndexSelectors.ts",
@@ -3719,14 +3644,26 @@
               ]
             },
             {
+              "name": "synchronisation",
+              "fullPath": "src/synchronisation",
+              "value": 12536,
+              "children": [
+                {
+                  "name": "useChartSynchronisation.tsx",
+                  "fullPath": "src/synchronisation/useChartSynchronisation.tsx",
+                  "value": 12536
+                }
+              ]
+            },
+            {
               "name": "context",
               "fullPath": "src/context",
-              "value": 9328,
+              "value": 9370,
               "children": [
                 {
                   "name": "chartLayoutContext.tsx",
                   "fullPath": "src/context/chartLayoutContext.tsx",
-                  "value": 7375
+                  "value": 7417
                 },
                 {
                   "name": "chartDataContext.tsx",
@@ -3771,18 +3708,6 @@
               ]
             },
             {
-              "name": "synchronisation",
-              "fullPath": "src/synchronisation",
-              "value": 9161,
-              "children": [
-                {
-                  "name": "useChartSynchronisation.tsx",
-                  "fullPath": "src/synchronisation/useChartSynchronisation.tsx",
-                  "value": 9161
-                }
-              ]
-            },
-            {
               "name": "fill",
               "fullPath": "src/fill",
               "value": 6064,
@@ -3797,12 +3722,12 @@
             {
               "name": "container",
               "fullPath": "src/container",
-              "value": 5197,
+              "value": 5699,
               "children": [
                 {
                   "name": "RootSurface.tsx",
                   "fullPath": "src/container/RootSurface.tsx",
-                  "value": 2507
+                  "value": 3009
                 },
                 {
                   "name": "ClipPathProvider.tsx",
@@ -3853,406 +3778,53 @@
         {
           "name": "node_modules",
           "fullPath": "node_modules",
-          "value": 404157,
+          "value": 346606,
           "children": [
             {
               "name": "@reduxjs",
               "fullPath": "node_modules/@reduxjs",
-              "value": 73113,
+              "value": 73515,
               "children": [
                 {
                   "name": "toolkit",
                   "fullPath": "node_modules/@reduxjs/toolkit",
-                  "value": 73113,
+                  "value": 73515,
                   "children": [
                     {
                       "name": "dist",
                       "fullPath": "node_modules/@reduxjs/toolkit/dist",
-                      "value": 60435,
+                      "value": 60845,
                       "children": [
                         {
                           "name": "redux-toolkit.esm.js",
                           "fullPath": "node_modules/@reduxjs/toolkit/dist/redux-toolkit.esm.js",
-                          "value": 60435
+                          "value": 60845
                         }
                       ]
                     },
                     {
                       "name": "node_modules",
                       "fullPath": "node_modules/@reduxjs/toolkit/node_modules",
-                      "value": 12678,
+                      "value": 12670,
                       "children": [
                         {
                           "name": "immer",
                           "fullPath": "node_modules/@reduxjs/toolkit/node_modules/immer",
-                          "value": 12678,
+                          "value": 12670,
                           "children": [
                             {
                               "name": "dist",
                               "fullPath": "node_modules/@reduxjs/toolkit/node_modules/immer/dist",
-                              "value": 12678,
+                              "value": 12670,
                               "children": [
                                 {
                                   "name": "immer.esm.mjs",
                                   "fullPath": "node_modules/@reduxjs/toolkit/node_modules/immer/dist/immer.esm.mjs",
-                                  "value": 12678
+                                  "value": 12670
                                 }
                               ]
                             }
                           ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": "es-toolkit",
-              "fullPath": "node_modules/es-toolkit",
-              "value": 62028,
-              "children": [
-                {
-                  "name": "dist",
-                  "fullPath": "node_modules/es-toolkit/dist",
-                  "value": 62028,
-                  "children": [
-                    {
-                      "name": "compat",
-                      "fullPath": "node_modules/es-toolkit/dist/compat",
-                      "value": 38047,
-                      "children": [
-                        {
-                          "name": "predicate",
-                          "fullPath": "node_modules/es-toolkit/dist/compat/predicate",
-                          "value": 14219,
-                          "children": [
-                            {
-                              "name": "isMatchWith.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/isMatchWith.mjs",
-                              "value": 6248
-                            },
-                            {
-                              "name": "matchesProperty.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/matchesProperty.mjs",
-                              "value": 1666
-                            },
-                            {
-                              "name": "matches.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/matches.mjs",
-                              "value": 990
-                            },
-                            {
-                              "name": "isObject.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/isObject.mjs",
-                              "value": 979
-                            },
-                            {
-                              "name": "isMatch.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/isMatch.mjs",
-                              "value": 977
-                            },
-                            {
-                              "name": "isArguments.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/isArguments.mjs",
-                              "value": 956
-                            },
-                            {
-                              "name": "isObjectLike.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/isObjectLike.mjs",
-                              "value": 883
-                            },
-                            {
-                              "name": "isArrayLikeObject.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/isArrayLikeObject.mjs",
-                              "value": 520
-                            },
-                            {
-                              "name": "isArrayLike.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/isArrayLike.mjs",
-                              "value": 518
-                            },
-                            {
-                              "name": "isSymbol.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/isSymbol.mjs",
-                              "value": 482
-                            }
-                          ]
-                        },
-                        {
-                          "name": "object",
-                          "fullPath": "node_modules/es-toolkit/dist/compat/object",
-                          "value": 7542,
-                          "children": [
-                            {
-                              "name": "get.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/object/get.mjs",
-                              "value": 1854
-                            },
-                            {
-                              "name": "cloneDeepWith.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/object/cloneDeepWith.mjs",
-                              "value": 1852
-                            },
-                            {
-                              "name": "has.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/object/has.mjs",
-                              "value": 1689
-                            },
-                            {
-                              "name": "cloneDeep.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/object/cloneDeep.mjs",
-                              "value": 1404
-                            },
-                            {
-                              "name": "property.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/object/property.mjs",
-                              "value": 743
-                            }
-                          ]
-                        },
-                        {
-                          "name": "util",
-                          "fullPath": "node_modules/es-toolkit/dist/compat/util",
-                          "value": 5958,
-                          "children": [
-                            {
-                              "name": "toPath.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/util/toPath.mjs",
-                              "value": 1864
-                            },
-                            {
-                              "name": "iteratee.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/util/iteratee.mjs",
-                              "value": 1697
-                            },
-                            {
-                              "name": "toString.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/util/toString.mjs",
-                              "value": 772
-                            },
-                            {
-                              "name": "toFinite.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/util/toFinite.mjs",
-                              "value": 614
-                            },
-                            {
-                              "name": "toNumber.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/util/toNumber.mjs",
-                              "value": 513
-                            },
-                            {
-                              "name": "eq.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/util/eq.mjs",
-                              "value": 498
-                            }
-                          ]
-                        },
-                        {
-                          "name": "_internal",
-                          "fullPath": "node_modules/es-toolkit/dist/compat/_internal",
-                          "value": 5428,
-                          "children": [
-                            {
-                              "name": "tags.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/tags.mjs",
-                              "value": 1132
-                            },
-                            {
-                              "name": "isDeepKey.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/isDeepKey.mjs",
-                              "value": 1104
-                            },
-                            {
-                              "name": "isKey.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/isKey.mjs",
-                              "value": 979
-                            },
-                            {
-                              "name": "compareValues.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/compareValues.mjs",
-                              "value": 577
-                            },
-                            {
-                              "name": "toKey.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/toKey.mjs",
-                              "value": 388
-                            },
-                            {
-                              "name": "getTag.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/getTag.mjs",
-                              "value": 369
-                            },
-                            {
-                              "name": "isIndex.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/isIndex.mjs",
-                              "value": 348
-                            },
-                            {
-                              "name": "isIterateeCall.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/isIterateeCall.mjs",
-                              "value": 330
-                            },
-                            {
-                              "name": "getSymbols.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/getSymbols.mjs",
-                              "value": 201
-                            }
-                          ]
-                        },
-                        {
-                          "name": "array",
-                          "fullPath": "node_modules/es-toolkit/dist/compat/array",
-                          "value": 3855,
-                          "children": [
-                            {
-                              "name": "orderBy.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/array/orderBy.mjs",
-                              "value": 3291
-                            },
-                            {
-                              "name": "sortBy.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/array/sortBy.mjs",
-                              "value": 366
-                            },
-                            {
-                              "name": "uniqBy.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/array/uniqBy.mjs",
-                              "value": 198
-                            }
-                          ]
-                        },
-                        {
-                          "name": "math",
-                          "fullPath": "node_modules/es-toolkit/dist/compat/math",
-                          "value": 1045,
-                          "children": [
-                            {
-                              "name": "range.mjs",
-                              "fullPath": "node_modules/es-toolkit/dist/compat/math/range.mjs",
-                              "value": 1045
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "name": "predicate",
-                      "fullPath": "node_modules/es-toolkit/dist/predicate",
-                      "value": 10834,
-                      "children": [
-                        {
-                          "name": "isEqualWith.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/predicate/isEqualWith.mjs",
-                          "value": 5643
-                        },
-                        {
-                          "name": "isPlainObject.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/predicate/isPlainObject.mjs",
-                          "value": 1705
-                        },
-                        {
-                          "name": "isLength.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/predicate/isLength.mjs",
-                          "value": 851
-                        },
-                        {
-                          "name": "isPrimitive.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/predicate/isPrimitive.mjs",
-                          "value": 815
-                        },
-                        {
-                          "name": "isBuffer.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/predicate/isBuffer.mjs",
-                          "value": 752
-                        },
-                        {
-                          "name": "isEqual.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/predicate/isEqual.mjs",
-                          "value": 570
-                        },
-                        {
-                          "name": "isTypedArray.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/predicate/isTypedArray.mjs",
-                          "value": 498
-                        }
-                      ]
-                    },
-                    {
-                      "name": "object",
-                      "fullPath": "node_modules/es-toolkit/dist/object",
-                      "value": 8211,
-                      "children": [
-                        {
-                          "name": "cloneDeepWith.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/object/cloneDeepWith.mjs",
-                          "value": 6740
-                        },
-                        {
-                          "name": "cloneDeep.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/object/cloneDeep.mjs",
-                          "value": 1471
-                        }
-                      ]
-                    },
-                    {
-                      "name": "array",
-                      "fullPath": "node_modules/es-toolkit/dist/array",
-                      "value": 2164,
-                      "children": [
-                        {
-                          "name": "uniqBy.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/array/uniqBy.mjs",
-                          "value": 1199
-                        },
-                        {
-                          "name": "flatten.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/array/flatten.mjs",
-                          "value": 965
-                        }
-                      ]
-                    },
-                    {
-                      "name": "function",
-                      "fullPath": "node_modules/es-toolkit/dist/function",
-                      "value": 2024,
-                      "children": [
-                        {
-                          "name": "once.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/function/once.mjs",
-                          "value": 742
-                        },
-                        {
-                          "name": "ary.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/function/ary.mjs",
-                          "value": 631
-                        },
-                        {
-                          "name": "identity.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/function/identity.mjs",
-                          "value": 401
-                        },
-                        {
-                          "name": "noop.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/function/noop.mjs",
-                          "value": 250
-                        }
-                      ]
-                    },
-                    {
-                      "name": "_internal",
-                      "fullPath": "node_modules/es-toolkit/dist/_internal",
-                      "value": 748,
-                      "children": [
-                        {
-                          "name": "isUnsafeProperty.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/_internal/isUnsafeProperty.mjs",
-                          "value": 493
-                        },
-                        {
-                          "name": "globalThis.mjs",
-                          "fullPath": "node_modules/es-toolkit/dist/_internal/globalThis.mjs",
-                          "value": 255
                         }
                       ]
                     }
@@ -4269,6 +3841,262 @@
                   "name": "decimal.mjs",
                   "fullPath": "node_modules/decimal.js-light/decimal.mjs",
                   "value": 49559
+                }
+              ]
+            },
+            {
+              "name": "es-toolkit",
+              "fullPath": "node_modules/es-toolkit",
+              "value": 32274,
+              "children": [
+                {
+                  "name": "dist",
+                  "fullPath": "node_modules/es-toolkit/dist",
+                  "value": 32274,
+                  "children": [
+                    {
+                      "name": "compat",
+                      "fullPath": "node_modules/es-toolkit/dist/compat",
+                      "value": 17713,
+                      "children": [
+                        {
+                          "name": "_internal",
+                          "fullPath": "node_modules/es-toolkit/dist/compat/_internal",
+                          "value": 6843,
+                          "children": [
+                            {
+                              "name": "isDeepKey.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/isDeepKey.mjs",
+                              "value": 1097
+                            },
+                            {
+                              "name": "tags.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/tags.mjs",
+                              "value": 1082
+                            },
+                            {
+                              "name": "isKey.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/isKey.mjs",
+                              "value": 972
+                            },
+                            {
+                              "name": "baseToString.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/baseToString.mjs",
+                              "value": 695
+                            },
+                            {
+                              "name": "compareValues.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/compareValues.mjs",
+                              "value": 570
+                            },
+                            {
+                              "name": "toKey.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/toKey.mjs",
+                              "value": 536
+                            },
+                            {
+                              "name": "hasOwn.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/hasOwn.mjs",
+                              "value": 439
+                            },
+                            {
+                              "name": "getTag.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/getTag.mjs",
+                              "value": 362
+                            },
+                            {
+                              "name": "isIndex.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/isIndex.mjs",
+                              "value": 341
+                            },
+                            {
+                              "name": "isIterateeCall.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/isIterateeCall.mjs",
+                              "value": 323
+                            },
+                            {
+                              "name": "objectValues.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/objectValues.mjs",
+                              "value": 232
+                            },
+                            {
+                              "name": "getSymbols.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/_internal/getSymbols.mjs",
+                              "value": 194
+                            }
+                          ]
+                        },
+                        {
+                          "name": "array",
+                          "fullPath": "node_modules/es-toolkit/dist/compat/array",
+                          "value": 3715,
+                          "children": [
+                            {
+                              "name": "orderBy.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/array/orderBy.mjs",
+                              "value": 3356
+                            },
+                            {
+                              "name": "sortBy.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/array/sortBy.mjs",
+                              "value": 359
+                            }
+                          ]
+                        },
+                        {
+                          "name": "util",
+                          "fullPath": "node_modules/es-toolkit/dist/compat/util",
+                          "value": 3306,
+                          "children": [
+                            {
+                              "name": "toPath.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/util/toPath.mjs",
+                              "value": 2247
+                            },
+                            {
+                              "name": "toString.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/util/toString.mjs",
+                              "value": 568
+                            },
+                            {
+                              "name": "eq.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/util/eq.mjs",
+                              "value": 491
+                            }
+                          ]
+                        },
+                        {
+                          "name": "predicate",
+                          "fullPath": "node_modules/es-toolkit/dist/compat/predicate",
+                          "value": 1958,
+                          "children": [
+                            {
+                              "name": "isObject.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/isObject.mjs",
+                              "value": 972
+                            },
+                            {
+                              "name": "isArrayLike.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/isArrayLike.mjs",
+                              "value": 511
+                            },
+                            {
+                              "name": "isSymbol.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/predicate/isSymbol.mjs",
+                              "value": 475
+                            }
+                          ]
+                        },
+                        {
+                          "name": "object",
+                          "fullPath": "node_modules/es-toolkit/dist/compat/object",
+                          "value": 1891,
+                          "children": [
+                            {
+                              "name": "get.mjs",
+                              "fullPath": "node_modules/es-toolkit/dist/compat/object/get.mjs",
+                              "value": 1891
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "name": "predicate",
+                      "fullPath": "node_modules/es-toolkit/dist/predicate",
+                      "value": 9535,
+                      "children": [
+                        {
+                          "name": "isEqualWith.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/predicate/isEqualWith.mjs",
+                          "value": 5681
+                        },
+                        {
+                          "name": "isPlainObject.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/predicate/isPlainObject.mjs",
+                          "value": 1700
+                        },
+                        {
+                          "name": "isLength.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/predicate/isLength.mjs",
+                          "value": 844
+                        },
+                        {
+                          "name": "isBuffer.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/predicate/isBuffer.mjs",
+                          "value": 745
+                        },
+                        {
+                          "name": "isEqual.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/predicate/isEqual.mjs",
+                          "value": 565
+                        }
+                      ]
+                    },
+                    {
+                      "name": "array",
+                      "fullPath": "node_modules/es-toolkit/dist/array",
+                      "value": 2148,
+                      "children": [
+                        {
+                          "name": "uniqBy.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/array/uniqBy.mjs",
+                          "value": 1190
+                        },
+                        {
+                          "name": "flatten.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/array/flatten.mjs",
+                          "value": 958
+                        }
+                      ]
+                    },
+                    {
+                      "name": "function",
+                      "fullPath": "node_modules/es-toolkit/dist/function",
+                      "value": 989,
+                      "children": [
+                        {
+                          "name": "once.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/function/once.mjs",
+                          "value": 744
+                        },
+                        {
+                          "name": "noop.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/function/noop.mjs",
+                          "value": 245
+                        }
+                      ]
+                    },
+                    {
+                      "name": "math",
+                      "fullPath": "node_modules/es-toolkit/dist/math",
+                      "value": 969,
+                      "children": [
+                        {
+                          "name": "range.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/math/range.mjs",
+                          "value": 969
+                        }
+                      ]
+                    },
+                    {
+                      "name": "_internal",
+                      "fullPath": "node_modules/es-toolkit/dist/_internal",
+                      "value": 920,
+                      "children": [
+                        {
+                          "name": "isUnsafeProperty.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/_internal/isUnsafeProperty.mjs",
+                          "value": 672
+                        },
+                        {
+                          "name": "globalThis.mjs",
+                          "fullPath": "node_modules/es-toolkit/dist/_internal/globalThis.mjs",
+                          "value": 248
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -4391,25 +4219,6 @@
                       "name": "number.js",
                       "fullPath": "node_modules/d3-scale/src/number.js",
                       "value": 37
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": "immer",
-              "fullPath": "node_modules/immer",
-              "value": 27831,
-              "children": [
-                {
-                  "name": "dist",
-                  "fullPath": "node_modules/immer/dist",
-                  "value": 27831,
-                  "children": [
-                    {
-                      "name": "immer.mjs",
-                      "fullPath": "node_modules/immer/dist/immer.mjs",
-                      "value": 27831
                     }
                   ]
                 }
@@ -5237,25 +5046,6 @@
                       "name": "index.js",
                       "fullPath": "node_modules/internmap/src/index.js",
                       "value": 1175
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": "clsx",
-              "fullPath": "node_modules/clsx",
-              "value": 368,
-              "children": [
-                {
-                  "name": "dist",
-                  "fullPath": "node_modules/clsx/dist",
-                  "value": 368,
-                  "children": [
-                    {
-                      "name": "clsx.mjs",
-                      "fullPath": "node_modules/clsx/dist/clsx.mjs",
-                      "value": 368
                     }
                   ]
                 }
