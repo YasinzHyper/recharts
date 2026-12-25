@@ -1,30 +1,30 @@
 <!-- recharts-bundle-size-report -->
 ### Bundle size
 
-Minified and gzipped sizes of 23 example bundles at `0924345`. [Open the full report](https://YasinzHyper.github.io/recharts/canary/bundle-size/).
+Minified and gzipped sizes of 23 example bundles at `ee4aa8b`. [Open the full report](https://YasinzHyper.github.io/recharts/canary/bundle-size/).
 
 | Bundle | Size |
 | --- | ---: |
-| AreaChart-AreaChartNavExample | 94.23 KB |
-| AreaChart-SimpleAreaChart | 111.04 KB |
-| BarChart-SimpleBarChart | 114.98 KB |
-| BarChart-TinyBarChart | 91.67 KB |
-| ComposedChart-ComposedChartNavExample | 102.06 KB |
-| ComposedChart-LineBarAreaComposedChart | 128.11 KB |
-| FunnelChart-FunnelChartExample | 97.13 KB |
-| LineChart-SimpleLineChart | 113.87 KB |
-| LineChart-SynchronizedLineChart | 133.75 KB |
-| LineChart-TinyLineChart | 93.47 KB |
-| PieChart-NightingaleChart | 102.31 KB |
-| PieChart-PieChartWithPaddingAngle | 91.67 KB |
-| RadarChart-RadarChartNavExample | 90.64 KB |
-| RadarChart-SpecifiedDomainRadarChart | 96.45 KB |
-| RadialBarChart-RadialBarChartNavExample | 92.08 KB |
-| RadialBarChart-WindRoseChart | 108.43 KB |
-| Sankey-SankeyCustomNodeExample | 96.12 KB |
-| ScatterChart-ScatterChartExample | 112.86 KB |
-| ScatterChart-ScatterChartNavExample | 92.97 KB |
-| SunburstChart-SunburstChartExample | 93.32 KB |
-| SunburstChart-SunburstChartNavExample | 81.56 KB |
-| TreeMap-NestedTreemap | 95.74 KB |
-| TreeMap-SimpleTreemap | 86.58 KB |
+| AreaChart-AreaChartNavExample | 94.78 KB |
+| AreaChart-SimpleAreaChart | 111.51 KB |
+| BarChart-SimpleBarChart | 115.51 KB |
+| BarChart-TinyBarChart | 92.23 KB |
+| ComposedChart-ComposedChartNavExample | 102.63 KB |
+| ComposedChart-LineBarAreaComposedChart | 128.56 KB |
+| FunnelChart-FunnelChartExample | 97.70 KB |
+| LineChart-SimpleLineChart | 114.32 KB |
+| LineChart-SynchronizedLineChart | 136.03 KB |
+| LineChart-TinyLineChart | 94.03 KB |
+| PieChart-NightingaleChart | 102.88 KB |
+| PieChart-PieChartWithPaddingAngle | 92.19 KB |
+| RadarChart-RadarChartNavExample | 91.16 KB |
+| RadarChart-SpecifiedDomainRadarChart | 97.00 KB |
+| RadialBarChart-RadialBarChartNavExample | 92.61 KB |
+| RadialBarChart-WindRoseChart | 108.93 KB |
+| Sankey-SankeyCustomNodeExample | 96.70 KB |
+| ScatterChart-ScatterChartExample | 113.44 KB |
+| ScatterChart-ScatterChartNavExample | 93.60 KB |
+| SunburstChart-SunburstChartExample | 93.92 KB |
+| SunburstChart-SunburstChartNavExample | 82.11 KB |
+| TreeMap-NestedTreemap | 96.34 KB |
+| TreeMap-SimpleTreemap | 87.16 KB |
